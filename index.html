@@ -1,33 +1,97 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Annette Vision - LR Health & Beauty</title>
-<style>body{font-family:Arial,sans-serif;margin:0;background:#f7f3ec;color:#1c2b21;line-height:1.6}.wrap{max-width:900px;margin:auto;padding:16px}header{background:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center}h1{margin:0;font-size:24px}.badge{background:#1b7a4d;color:#fff;padding:6px 10px;border-radius:20px}.btn{display:inline-block;background:#1b7a4d;color:#fff;padding:12px 18px;border-radius:30px;text-decoration:none;font-weight:bold}.gold{background:#b9974a}.big{font-size:36px;color:#1b7a4d;font-weight:900;line-height:1.2}.card{background:#fff;border-radius:16px;padding:16px;margin:12px 0}.bien{color:#1b7a4d;font-weight:900;text-transform:uppercase}footer{background:#12281a;color:#fff;padding:20px;font-size:13px}</style></head>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f7f3ec;color:#1c2b21;line-height:1.6}
+.wrap{max-width:980px;margin:auto;padding:16px}
+header{background:#fff;border-bottom:3px solid #c9a24b;padding:14px 0;position:sticky;top:0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.badge{background:#1c2b21;color:#fff;padding:6px 10px;border-radius:20px;font-size:12px;letter-spacing:1px}
+.logo{font-size:28px;font-weight:900;line-height:1}
+.logo small{display:block;font-size:13px;font-weight:400;color:#6b5a2e}
+nav a{margin:0 6px;color:#1c2b21;text-decoration:none;font-weight:700;font-size:14px}
+.btn{display:inline-block;background:#1c2b21;color:#fff;padding:12px 18px;border-radius:30px;text-decoration:none;font-weight:800;margin:6px 6px 6px 0}
+.btn.gold{background:#c9a24b;color:#1c2b21}
+.btn.white{background:#fff;color:#1c2b21;border:2px solid #1c2b21}
+.btn.small{padding:9px 14px;font-size:14px}
+.hero{background:#fff;border-radius:20px;padding:22px;margin-top:16px}
+.hero h1{font-size:34px;margin:8px 0 4px}
+.hero h2{font-size:22px;color:#6b5a2e;margin:0 0 10px}
+.hero img,.card img,.block img{width:100%;border-radius:16px;margin-top:12px}
+.section{background:#fff;border-radius:20px;padding:20px;margin-top:16px}
+.section h2{font-size:28px;margin-top:0}
+.big{font-size:32px;font-weight:900;color:#6b5a2e;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.hero h1{font-size:28px}nav{display:none}}
+.card{border:1px solid #e8ddc2;border-radius:16px;padding:16px;background:#fffdf7}
+.card h3{margin:0 0 6px;font-size:20px}
+.bien{background:#eef3e6;color:#2e4a22;display:inline-block;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:800;margin-bottom:8px}
+.price{font-weight:800;margin:10px 0}
+.step{background:#f7f3ec;border-radius:14px;padding:14px}
+footer{background:#1c2b21;color:#fff;border-radius:20px;padding:20px;margin:16px 0;text-align:center}
+footer a{color:#ffd98a}
+</style>
+</head>
 <body>
-<header><div><span class="badge">LR</span> <b>Annette Vision</b><br><small>Distributrice indépendante LR Health & Beauty</small></div><a class="btn" href="https://wa.me/33641303144?text=Bonjour%20Annette">Commander sur WhatsApp</a></header>
+<header><div class="wrap top">
+<div><span class="badge">LR</span><div class="logo">Annette Vision<small>Distributrice indépendante LR Health & Beauty</small></div></div>
+<nav><a href="#decouvrir">Découvrir</a><a href="#bienetre">Bien-être</a><a href="#boutique">Boutique</a><a href="#comment">Comment ça marche</a><a href="#contact">Contact</a></nav>
+<a class="btn small" href="#decouvrir">Découvrir</a>
+</div></header>
+
 <div class="wrap">
-<h2>La beauté commence par le bien-être.</h2>
-<div class="big">Votre bien-être,<br>notre priorité.</div>
-<p>Conseils personnalisés et commande simple sur WhatsApp avec Annette. Tél / WhatsApp : +33 6 41 30 31 44 • Mail : ndangaannette@gmail.com</p>
-<a class="btn" href="#boutique">Voir la boutique</a> <a class="btn gold" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20je%20veux%20etre%20Client%20Privilegie">Devenir Client Privilégié</a>
-
-<h2 id="boutique">La Boutique</h2>
-<div class="card"><h3>Gel Pêche</h3><div class="bien">Bien-être</div><p>Goût fruité de pêche, sans sucre ajouté. 98 pour cent aloe vera. Routine légère et fraîche.</p><b>Prix sur WhatsApp</b><br><a class="btn" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20prix%20Gel%20Peche">Commander sur WhatsApp</a></div>
-<div class="card"><h3>Gel Miel</h3><div class="bien">Bien-être</div><p>90 pour cent aloe vera + 9 pour cent miel. Douceur, hydratation, vitalité.</p><b>Prix sur WhatsApp</b><br><a class="btn" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20prix%20Gel%20Miel">Commander sur WhatsApp</a></div>
-<div class="card"><h3>Gel Freedom</h3><div class="bien">Bien-être</div><p>88 pour cent aloe vera. Fluidité et confort dans les mouvements. Rituel mobilité simple.</p><b>Prix sur WhatsApp</b><br><a class="btn" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20prix%20Gel%20Freedom">Commander sur WhatsApp</a></div>
-<div class="card"><h3>Gel Sivera</h3><div class="bien">Bien-être</div><p>90 pour cent aloe vera, miel, ortie. Légèreté et vitalité.</p><b>Prix sur WhatsApp</b><br><a class="btn" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20prix%20Gel%20Sivera">Commander sur WhatsApp</a></div>
-<div class="card"><h3>Mind Master Gold</h3><div class="bien">Bien-être</div><p>Concentration, clarté, énergie et vitalité. 80 ml par jour.</p><b>Prix sur WhatsApp</b><br><a class="btn" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20prix%20Mind%20Master">Commander sur WhatsApp</a></div>
-<div class="card"><h3>Zeitgard</h3><div class="bien">Bien-être</div><p>Nettoyage doux, hydratation, éclat et fraîcheur.</p><b>Prix sur WhatsApp</b><br><a class="btn" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20prix%20Zeitgard">Commander sur WhatsApp</a></div>
-<div class="card"><h3>Body Mission</h3><div class="bien">Bien-être</div><p>Routine équilibrée, énergie et confort au quotidien.</p><b>Prix sur WhatsApp</b><br><a class="btn" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20prix%20Body%20Mission">Commander sur WhatsApp</a></div>
-
-<h2>BIEN-ÊTRE, en grand, pour vous aider à choisir</h2>
-<div class="card"><p><b>Votre bien-être, notre priorité.</b> Chaque produit a ses bénéfices en langage bien-être général, sans promesse médicale.</p></div>
-
-<h2>Client Privilégié ou Partenaire</h2>
-<div class="card"><p>Offres exclusives, conseils, commandes simplifiées.</p><a class="btn" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20je%20veux%20devenir%20Partenaire">Je veux devenir Partenaire</a></div>
-
-<h2>Contact</h2>
-<p>Téléphone / WhatsApp : +33 6 41 30 31 44<br>E-mail : ndangaannette@gmail.com</p>
-<a class="btn" href="https://wa.me/33641303144?text=Bonjour%20Annette">Discuter sur WhatsApp</a>
+<div class="hero">
+<h1>La beauté commence par le bien-être.</h1>
+<h2>Votre bien-être, notre priorité.</h2>
+<p><b>Annette, distributrice indépendante LR Health & Beauty, vous aide à comprendre et à choisir une routine bien-être et beauté adaptée à vous, sans obligation d'achat.</b></p>
+<p>Vous découvrez d'abord, vous posez votre question, vous décidez ensuite. Pas de pression, conseil avant commande.</p>
+<a class="btn" href="#bienetre">Découvrir le bien-être</a>
+<a class="btn gold" href="#comment">Comment ça marche</a>
+<p style="font-size:14px">Tél / WhatsApp : +33 6 41 30 31 44 • Mail : ndangaannette@gmail.com</p>
+<img src="annette-aloe-1.jpg" alt="Annette Vision Aloe Vera">
 </div>
-<footer><div class="wrap"><b>Annette Vision</b> - Distributrice indépendante LR Health & Beauty. Ce site n'est pas le site officiel de la marque.<br>Les compléments alimentaires ne remplacent pas une alimentation variée et équilibrée. Ils ne servent pas à diagnostiquer, traiter ou prévenir une maladie. Prix à confirmer sur WhatsApp.</div></footer>
-</body></html>
+
+<div class="section" id="decouvrir">
+<h2>D'abord, comprendre</h2>
+<div class="grid">
+<div class="step"><h3>Qu'est-ce que LR Health & Beauty ?</h3><p>LR, c'est une marque de bien-être et de beauté, avec des routines à base d'aloe vera et des soins pour le quotidien. On vous explique chaque produit simplement, pour que vous choisissiez en confiance.</p></div>
+<div class="step"><h3>Qu'est-ce que le bien-être au quotidien ?</h3><p>C'est se sentir bien dans son corps, dans sa peau, dans sa journée. Hydratation, douceur, routine légère, moments pour soi. On commence petit, on ajuste avec vous.</p></div>
+<div class="step"><h3>Qui est Annette ?</h3><p>Annette vous accompagne avec un conseil personnalisé. Elle répond à vos questions sur WhatsApp, elle vous aide à choisir, et c'est vous qui décidez si vous commandez.</p></div>
+</div>
+<img src="PHOTO-2026-11-21-12-23-26.jpg" alt="Annette Vision">
+</div>
+
+<div class="section" id="comment">
+<h2>Comment ça marche en 3 étapes</h2>
+<div class="grid">
+<div class="step"><h3>1. Je découvre</h3><p>Vous lisez les explications, vous regardez les produits, sans obligation.</p></div>
+<div class="step"><h3>2. Je pose ma question</h3><p>Vous envoyez votre question sur WhatsApp à Annette, pour un conseil personnalisé.</p><a class="btn small" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20je%20veux%20un%20conseil%20bien-%C3%AAtre">Poser une question sur WhatsApp</a></div>
+<div class="step"><h3>3. Je choisis si je commande</h3><p>Vous choisissez tranquillement si vous commandez. Pas d'obligation, c'est vous qui décidez.</p></div>
+</div>
+</div>
+
+<div class="section" id="bienetre">
+<div class="big">BIEN-ÊTRE</div>
+<h2 style="text-align:center">Votre bien-être d'abord, la beauté suit.</h2>
+<p style="text-align:center">Bien-être, beauté, routine quotidienne. On vous aide à trouver une routine simple, douce, qui vous ressemble.</p>
+<div class="grid">
+<div class="step"><h3>Bien-être</h3><p>Routines douces pour se sentir bien chaque jour, hydratation et confort.</p></div>
+<div class="step"><h3>Beauté</h3><p>Soins pour une peau douce, éclat et fraîcheur, avec des gestes simples.</p></div>
+</div>
+<img src="PHOTO-2026-11-21-12-23-06.jpg" alt="Bien-être Annette Vision">
+</div>
+
+<div class="section" id="boutique">
+<h2>La Boutique</h2>
+<p>Pour chaque produit, lisez d'abord la description et les bienfaits, puis demandez conseil. Commander arrive après, si vous le souhaitez. Prix sur WhatsApp pour tous les produits.</p>
+<div class="grid">
+
+<div class="card"><h3>Gel Pêche</h3><div class="bien">BIEN-ÊTRE</div><p>Goût fruité de pêche, sans sucre ajouté. 98 pour cent aloe vera. Routine légère et fraîche, pour les personnes qui surveillent le sucre.</p><p class="price">Prix sur WhatsApp</p><a class="btn small" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20conseil%20Gel%20Peche">Demander conseil</a><a class="btn small white" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20prix%20Gel%20Peche">Commander</a></div>
+
+<div class="card"><h3>Gel Miel</h3><div class="bien">BIEN-ÊTRE</div><p>98 pour cent aloe vera + 9 pour cent miel. Douceur, hydratation, routine douce au quotidien.</p><p class="price">Prix sur WhatsApp</p><a class="btn small" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20conseil%20Gel%20Miel">Demander conseil</a><a class="btn small white" href="https://wa.me/33641303144?text=Bonjour%20Annette%2C%20prix%20Gel%20Miel">Commander</a></div>
+
+<div class="card"><h3>Gel Freedom</h3><div class="bien">BIEN-ÊTRE</div><p>98 pour cent aloe vera. Fluidité et confort dans les mouvements, pour se sentir plus libre au quotidien, soupl
+
